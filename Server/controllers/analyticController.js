@@ -1,5 +1,5 @@
 import * as analyticsService from "../services/analyticService.js";
-// controllers/analytics.controller.js
+// controllers/analyticController.js
 export const getAdminAnalytics = async (req, res) => {
   try {
     const data = await analyticsService.getFinancialAnalytics();
@@ -49,7 +49,7 @@ export const handleGlobalSearch = async (req, res) => {
     }
 
     // Call the service logic we wrote in the previous step
-    const results = await analyticsService.globalSearch(req, res);
+    await analyticsService.globalSearch(req, res);
 
     /**
      * NOTE: If your service function uses res.status().json(),
